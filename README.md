@@ -38,13 +38,6 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evol
   <img src="https://skillicons.dev/icons?i=javascript,react" alt="JavaScript e React">
 </div>
 
-### ⚙️ Ferramentas e tecnologias que estou explorando
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=figma,bootstrap,sass,npm,vercel,netlify" alt="Figma, Bootstrap, Sass, NPM, Vercel e Netlify">
-</div>
-
----
 
 ## 💻 O que eu desenvolvo
 
