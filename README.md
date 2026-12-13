@@ -99,28 +99,27 @@ Estou sempre buscando criar projetos que demonstrem minha evolução, criativida
 
 ## 📊 Estatísticas do GitHub
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12\&show_icons=true\&theme=github_dark\&hide_border=true\&locale=pt-br)" alt="Estatísticas do GitHub" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12&layout=compact&theme=github_dark&hide_border=true&locale=pt-br](https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12\&layout=compact\&theme=github_dark\&hide_border=true\&locale=pt-br)" alt="Linguagens mais utilizadas" /> \</p>
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12\&show_icons=true\&theme=github_dark\&hide_border=true\&locale=pt-br)" alt="Estatísticas do GitHub" />
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12&layout=compact&theme=github_dark&hide_border=true&locale=pt-br](https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12\&layout=compact\&theme=github_dark\&hide_border=true\&locale=pt-br)" alt="Linguagens mais utilizadas" />
+\</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=lincolndouglasdev12&theme=github-dark-blue&hide_border=true&locale=pt_BR](https://streak-stats.demolab.com?user=lincolndouglasdev12\&theme=github-dark-blue\&hide_border=true\&locale=pt_BR)" alt="Sequência de contribuições" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=lincolndouglasdev12&theme=github-dark-blue&hide_border=true&locale=pt_BR](https://streak-stats.demolab.com?user=lincolndouglasdev12\&theme=github-dark-blue\&hide_border=true\&locale=pt_BR)" alt="Sequência de contribuições" />
+\</p>
 
 ---
 
 ## 🌐 Vamos nos conectar?
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/lincolndev1/](https://www.linkedin.com/in/lincolndev1/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge\&logo=linkedin\&logoColor=white)" height="35" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:lincolndouglas.dev\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-000000?style=for-the-badge\&logo=gmail\&logoColor=white)" height="35" alt="Gmail" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/lincolndouglas.dev/](https://www.instagram.com/lincolndouglas.dev/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-000000?style=for-the-badge\&logo=instagram\&logoColor=white)" height="35" alt="Instagram" />
-&#x20; \</a>
-\</p>
+\<p align="left">   \<a href="[https://www.linkedin.com/in/lincolndev1/](https://www.linkedin.com/in/lincolndev1/)">     \<img src="[https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge\&logo=linkedin\&logoColor=white)" height="35" alt="LinkedIn" />   \</a>   \<a href="mailto\:lincolndouglas.dev\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-000000?style=for-the-badge\&logo=gmail\&logoColor=white)" height="35" alt="Gmail" />   \</a>   \<a href="[https://www.instagram.com/lincolndouglas.dev/](https://www.instagram.com/lincolndouglas.dev/)">     \<img src="[https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-000000?style=for-the-badge\&logo=instagram\&logoColor=white)" height="35" alt="Instagram" />   \</a> \</p>
 
 ---
 
-\<p align="center">   \<i>"Transformando ideias em código, problemas em soluções e sonhos em realidade."\</i> 🚀 \</p>
+\<p align="center">
+&#x20; \<i>"Transformando ideias em código, problemas em soluções e sonhos em realidade."\</i> 🚀
+\</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00BFFF\&height=100\&section=footer)" alt="Rodapé decorativo" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00BFFF\&height=100\&section=footer)" alt="Rodapé decorativo" />
+\</p>
