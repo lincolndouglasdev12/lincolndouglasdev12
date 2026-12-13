@@ -2,9 +2,9 @@
 
 ### 💻 Desenvolvedor Front-End | Desenvolvedor Web
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es;Desenvolvendo+experi%C3%AAncias+digitais;Tecnologia+que+gera+resultados;Criando+o+futuro+atrav%C3%A9s+do+c%C3%B3digo](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=700\&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es;Desenvolvendo+experi%C3%AAncias+digitais;Tecnologia+que+gera+resultados;Criando+o+futuro+atrav%C3%A9s+do+c%C3%B3digo)" alt="Animação de apresentação" />
-\</p>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es;Desenvolvendo+experi%C3%AAncias+digitais;Tecnologia+que+gera+resultados;Criando+o+futuro+atrav%C3%A9s+do+c%C3%B3digo" alt="Animação de apresentação">
+</div>
 
 ---
 
@@ -28,21 +28,21 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evol
 
 ### 📌 Conhecimentos atuais
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,git,github,vscode](https://skillicons.dev/icons?i=html,css,git,github,vscode)" alt="HTML, CSS, Git, GitHub e VS Code" />
-\</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode" alt="HTML, CSS, Git, GitHub e VS Code">
+</div>
 
 ### 📚 Em aprendizado
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,react](https://skillicons.dev/icons?i=javascript,react)" alt="JavaScript e React" />
-\</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=javascript,react" alt="JavaScript e React">
+</div>
 
 ### ⚙️ Ferramentas e tecnologias que estou explorando
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=figma,bootstrap,sass,npm,vercel,netlify](https://skillicons.dev/icons?i=figma,bootstrap,sass,npm,vercel,netlify)" alt="Figma, Bootstrap, Sass, NPM, Vercel e Netlify" />
-\</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=figma,bootstrap,sass,npm,vercel,netlify" alt="Figma, Bootstrap, Sass, NPM, Vercel e Netlify">
+</div>
 
 ---
 
@@ -74,11 +74,11 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evol
 
 ## 📌 Projetos em destaque
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/lincolndouglasdev12?tab=repositories](https://github.com/lincolndouglasdev12?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/VER%20MEUS%20PROJETOS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VER%20MEUS%20PROJETOS-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Ver meus projetos" />
-&#x20; \</a>
-\</p>
+<div align="center">
+  <a href="https://github.com/lincolndouglasdev12?tab=repositories">
+    <img src="https://img.shields.io/badge/VER%20MEUS%20PROJETOS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver meus projetos">
+  </a>
+</div>
 
 Confira meus repositórios para acompanhar meus projetos, estudos e minha evolução como desenvolvedor.
 
@@ -99,27 +99,37 @@ Estou sempre buscando criar projetos que demonstrem minha evolução, criativida
 
 ## 📊 Estatísticas do GitHub
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12\&show_icons=true\&theme=github_dark\&hide_border=true\&locale=pt-br)" alt="Estatísticas do GitHub" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12&layout=compact&theme=github_dark&hide_border=true&locale=pt-br](https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12\&layout=compact\&theme=github_dark\&hide_border=true\&locale=pt-br)" alt="Linguagens mais utilizadas" />
-\</p>
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas">
+</div>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=lincolndouglasdev12&theme=github-dark-blue&hide_border=true&locale=pt_BR](https://streak-stats.demolab.com?user=lincolndouglasdev12\&theme=github-dark-blue\&hide_border=true\&locale=pt_BR)" alt="Sequência de contribuições" />
-\</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=lincolndouglasdev12&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições">
+</div>
 
 ---
 
 ## 🌐 Vamos nos conectar?
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/lincolndev1/](https://www.linkedin.com/in/lincolndev1/)">     \<img src="[https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge\&logo=linkedin\&logoColor=white)" height="35" alt="LinkedIn" />   \</a>   \<a href="mailto\:lincolndouglas.dev\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-000000?style=for-the-badge\&logo=gmail\&logoColor=white)" height="35" alt="Gmail" />   \</a>   \<a href="[https://www.instagram.com/lincolndouglas.dev/](https://www.instagram.com/lincolndouglas.dev/)">     \<img src="[https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-000000?style=for-the-badge\&logo=instagram\&logoColor=white)" height="35" alt="Instagram" />   \</a> \</p>
+<div align="left">
+  <a href="https://www.linkedin.com/in/lincolndev1/">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn">
+  </a>
+  <a href="mailto:lincolndouglas.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Gmail">
+  </a>
+  <a href="https://www.instagram.com/lincolndouglas.dev/">
+    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" height="35" alt="Instagram">
+  </a>
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Transformando ideias em código, problemas em soluções e sonhos em realidade."\</i> 🚀
-\</p>
+<div align="center">
+  <i>"Transformando ideias em código, problemas em soluções e sonhos em realidade."</i> 🚀
+</div>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00BFFF\&height=100\&section=footer)" alt="Rodapé decorativo" />
-\</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=100&section=footer" alt="Rodapé decorativo">
+</div>
