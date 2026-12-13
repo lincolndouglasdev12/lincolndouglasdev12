@@ -1,76 +1,67 @@
-# 😎 Olá! Eu sou Lincoln Douglas
+# 👨‍💻 Lincoln Douglas
 
-### 💻 Desenvolvedor Front-End
+### Desenvolvedor Front-End | Desenvolvedor Web
 
-Sou programador Front-End e apaixonado por tecnologia desde pequeno!
-
-Atualmente, estou aprendendo e criando projetos com HTML e CSS, sempre buscando evoluir e aprimorar minhas habilidades.
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es;Desenvolvendo+experi%C3%AAncias+digitais;Tecnologia+que+gera+resultados](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=600\&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es;Desenvolvendo+experi%C3%AAncias+digitais;Tecnologia+que+gera+resultados)" /> \</p>
 
 ---
 
-### Tecnologias
+## 🚀 Sobre mim
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="35" />
-</div>
+Sou desenvolvedor Front-End apaixonado por tecnologia, inovação e desenvolvimento de soluções digitais.
 
----
+Atualmente, estou aprimorando minhas habilidades e desenvolvendo projetos com foco na criação de interfaces modernas, funcionais e responsivas.
 
-### Aprendendo
+Meu objetivo é utilizar a tecnologia para **resolver problemas reais de empresas, otimizar processos, melhorar experiências e contribuir para o crescimento dos negócios**, aumentando significativamente seus resultados e sua lucratividade.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="35" />
-</div>
+Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evoluir profissionalmente.
 
 ---
 
-### Objetivos
+## 🛠️ Tecnologias e ferramentas
 
-- Criar projetos cada vez melhores.
-- Aprimorar minhas habilidades.
-- Aprender novas tecnologias.
-- Crescer profissionalmente na área de programação.
-- Conquistar minha primeira oportunidade profissional.
+**Conhecimentos atuais**
 
----
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,git,github,vscode](https://skillicons.dev/icons?i=html,css,git,github,vscode)" />
+\</p>
 
-### Entre em contato comigo
+**Em aprendizado**
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/lincolndev1/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" height="35" />
-  </a>
-  <a href="mailto:lincolndouglas.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" height="35" />
-  </a>
-  <a href="https://www.instagram.com/lincolndouglas.dev/">
-    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000000" height="35" />
-  </a>
-</div>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,react](https://skillicons.dev/icons?i=javascript,react)" />
+\</p>
 
 ---
 
-<div align="center">
+## 🎯 Objetivos profissionais
 
-**"Transformando ideias em código e sonhos em realidade."** 🚀
+- Desenvolver aplicações modernas, rápidas e responsivas.
+- Criar soluções digitais que resolvam problemas reais.
+- Aprimorar continuamente minhas habilidades técnicas.
+- Explorar novas tecnologias e boas práticas de desenvolvimento.
+- Contribuir para o crescimento e a transformação digital de empresas.
+- Conquistar novas oportunidades e crescer profissionalmente na área de tecnologia.
 
-</div>
+---
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=lincolndouglasdev12&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/lincolndouglasdev12)
+## 📊 Estatísticas do GitHub
 
-### Entre em contato comigo
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=lincolndouglasdev12\&show_icons=true\&theme=tokyonight\&hide_border=true\&locale=pt-br)" />
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br](https://github-readme-stats.vercel.app/api/top-langs/?username=lincolndouglasdev12\&layout=compact\&theme=tokyonight\&hide_border=true\&locale=pt-br)" />
+\</p>
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/lincolndev1/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" height="35" />
-  </a>
-  <a href="mailto:lincolndouglas.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" height="35" />
-  </a>
-  <a href="https://www.instagram.com/lincolndouglas.dev/">
-    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" height="35" />
-  </a>
-</div>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=lincolndouglasdev12&theme=tokyonight&hide_border=true&locale=pt_BR](https://streak-stats.demolab.com?user=lincolndouglasdev12\&theme=tokyonight\&hide_border=true\&locale=pt_BR)" />
+\</p>
+
+---
+
+## 🌐 Vamos nos conectar?
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/lincolndev1/](https://www.linkedin.com/in/lincolndev1/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:lincolndouglas.dev\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/lincolndouglas.dev/](https://www.instagram.com/lincolndouglas.dev/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<i>"Transformando ideias em código, problemas em soluções e tecnologia em resultados."\</i> 🚀 \</p>
